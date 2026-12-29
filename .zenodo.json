@@ -1,0 +1,47 @@
+{
+  "title": "survRM2: Comparing Restricted Mean Survival Time",
+  "upload_type": "software",
+  "description": "<p>The survRM2 package performs two-sample comparisons using the restricted mean survival time (RMST) as a summary measure of the survival time distribution. Three kinds of between-group contrast metrics (the difference in RMST, the ratio of RMST, and the ratio of the restricted mean time lost) are computed, with unadjusted analyses and an ANCOVA-type covariate adjustment.</p>",
+  "creators": [
+    {
+      "name": "Uno, Hajime",
+      "affiliation": "Dana-Farber Cancer Institute",
+      "orcid": "0000-0003-0622-8471"
+    },
+    {
+      "name": "Lu, Tian",
+      "affiliation": "Stanford University",
+      "orcid": "0000-0002-7345-7842"
+    },
+    {
+      "name": "Horiguchi, Miki",
+      "affiliation": "Dana-Farber Cancer Institute",
+      "orcid": "0000-0002-9800-1954"
+    },
+    {
+      "name": "Cronin, Angel",
+      "affiliation": "Dana-Farber Cancer Institute",
+      "orcid": "0000-0002-7795-8082"
+    },
+    {
+      "name": "Battioui, Chakib",
+      "orcid": "0000-0002-4621-8313"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Bell, James",
+      "type": "Other"
+    }
+  ],
+  "license": "gpl-2.0-or-later",
+  "access_right": "open",
+  "keywords": [
+    "R package",
+    "survival analysis",
+    "restricted mean survival time",
+    "RMST",
+    "time-to-event data",
+    "clinical trials"
+  ]
+}
